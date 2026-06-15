@@ -1,0 +1,17 @@
+{
+  "name": "project2-database-integration-crud",
+  "version": "1.0.0",
+  "description": "A REST API with full CRUD operations on a User model, using Express and Sequelize ORM with SQLite.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "keywords": ["rest-api", "express", "nodejs", "sequelize", "sqlite", "crud", "orm"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "sequelize": "^6.37.3",
+    "sqlite3": "^5.1.7"
+  }
+}
